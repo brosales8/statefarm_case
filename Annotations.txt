@@ -1,0 +1,11 @@
+Lote Area: 2145m2
+140 mil Limpieza Monthly
+246 mil pesos Administracion
+Predial 141M paga ~1.6M Anually
+
+Pendiente tema de Fidecomiso y Visita para el viernes 12/04
+
+
+Transaction_ID T0000039 is duplicated -> Need to be removed
+Ledger_Dept L299 is not mapped in dim_expense_map (HR_Ledger_Map / Ledger_Budget_Map) 
+Transaction T000865 / Ledger_Dept L299 does not match HR_Dept, Budget_Dept and Reporting_Function
